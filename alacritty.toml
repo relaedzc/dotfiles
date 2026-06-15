@@ -18,7 +18,7 @@ TERM = "xterm-256color"
 size = 12.0
 
 [font.bold]
-family = "Mononoki Nerd Font"
+family = "JetBrainsMono Nerd Font"
 style = "Bold"
 
 [font.glyph_offset]
@@ -26,11 +26,11 @@ x = 0
 y = 0
 
 [font.italic]
-family = "Mononoki Nerd Font"
+family = "JetBrainsMono Nerd Font"
 style = "Italic"
 
 [font.normal]
-family = "Mononoki Nerd Font"
+family = "JetBrainsMono Nerd Font"
 style = "Regular"
 
 [font.offset]
@@ -81,7 +81,7 @@ semantic_escape_chars = ",│`|:\"' ()[]{}<>"
 
 [shell]
 args = ["--login"]
-program = "/bin/zsh"
+program = "/usr/bin/zsh"
 
 [window]
 
